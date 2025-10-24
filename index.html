@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GODS TEAM FREE FIRE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GODS TEAM FREE FIRE</h1>
+  </header>
+
+  <main class="wrap">
+    <div class="qr-card">
+      <img src="qr.png" alt="QR Code" id="qr">
+    </div>
+
+    <div class="buttons">
+      <a id="screenshotShare" class="btn" href="https://wa.me/917878622242" target="_blank" rel="noopener">📸 Screenshot Share</a>
+      <a id="signIn" class="btn" href="https://karanbannaa108.github.io/GODS-TEAM-PANEL-GTP/" target="_blank" rel="noopener">🔑 Sign In</a>
+      <button id="refundBtn" class="btn primary">💰 Refund Request</button>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Refund Request</h2>
+      <p class="muted">Type your refund message below and press Send.</p>
+      <textarea id="refundMessage" placeholder="Write your message..."></textarea>
+      <div class="modal-actions">
+        <button id="sendBtn" class="btn primary">Send</button>
+        <button id="closeBtn" class="btn">Cancel</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
